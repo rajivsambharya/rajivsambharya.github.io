@@ -145,6 +145,17 @@ I am recruiting PhD students to join in Fall 2027: see [Joining the Group](/grou
 <div class="talks-list">
 
 <div class="news-group">
+<div class="news-date">Mar 2027</div>
+<div class="news-entries" markdown="1">
+
+<div class="news-entry" markdown="1">
+**INFORMS Computing Society Conference**, <span class="talk-location">Pittsburgh, PA</span>
+</div>
+
+</div>
+</div>
+
+<div class="news-group">
 <div class="news-date">Jul 2027</div>
 <div class="news-entries" markdown="1">
 
@@ -164,6 +175,10 @@ I am recruiting PhD students to join in Fall 2027: see [Joining the Group](/grou
 <div class="news-group">
 <div class="news-date">Nov 2026</div>
 <div class="news-entries" markdown="1">
+
+<div class="news-entry" markdown="1">
+Welcome to [Annalise Alexander](/group/), who has joined the group as an undergraduate researcher!
+</div>
 
 <div class="news-entry" markdown="1">
 I gave a talk at the **INFORMS Annual Meeting** in San Francisco on **[Learning Algorithm Hyperparameters for Fast Parametric Convex Optimization]({{rajivsambharya.github.io}}/slides/informs_2026.pdf)**.
